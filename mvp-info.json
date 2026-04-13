@@ -1,0 +1,19 @@
+{
+  "name": "POS Local Server MVP",
+  "slug": "pos-local-server-mvp",
+  "created_at": "2026-04-13T11:30:06.020Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://pos-local-server-mvp-web.onrender.com",
+    "backend_prod": "https://pos-local-server-mvp-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
